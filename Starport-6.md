@@ -1,4 +1,4 @@
-# Starport v6
+# Starport 6
 
 ## Features
 
